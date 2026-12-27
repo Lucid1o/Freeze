@@ -35,7 +35,7 @@ Audio and video are processed inside your browser. The extension does not record
 
 - Google Meet in Chrome only.
 - In Weak and Bad, some real sound and picture still gets through.
-- Early version: tested with a fake camera and microphone. More real-call testing is needed.
+- Early version: More real-call testing is needed.
 
 ## Use it responsibly
 
