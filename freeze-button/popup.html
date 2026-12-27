@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { width: 280px; margin: 0; padding: 18px; background: #16181d; color: #f2f3f5;
+         font: 13px system-ui, sans-serif; text-align: center; }
+  h1 { font-size: 15px; margin: 0 0 16px; }
+  #power { width: 120px; height: 120px; border-radius: 50%; border: 6px solid #2b2f38; cursor: pointer;
+           background: #222630; color: #fff; font-size: 20px; font-weight: 600; }
+  #power.on { background: #e5484d; border-color: #7a2a2e; }
+  #power:disabled { opacity: .4; cursor: default; }
+  #status { margin: 10px 0 16px; color: #9aa0aa; min-height: 18px; }
+  .group { display: flex; background: #222630; border-radius: 10px; padding: 3px; margin-top: 8px; }
+  .group button { flex: 1; border: 0; background: none; color: #9aa0aa; padding: 7px 0;
+                  border-radius: 8px; cursor: pointer; font: inherit; }
+  .group button.sel { background: #3b82f6; color: #fff; }
+  footer { margin-top: 14px; font-size: 11px; color: #6b7280; }
+</style>
+<h1>Freeze</h1>
+<button id="power">Start</button>
+<div id="status"></div>
+<div class="group" id="level"></div>
+<div class="group" id="parts"></div>
+<div class="group" id="seconds"></div>
+<footer>Alt+Q starts and stops</footer>
+<script src="popup.js"></script>
